@@ -732,3 +732,49 @@ a:hover { color: var(--gold); }
   .video-card figcaption span { font-size: 0.85rem; }
   .video-row { grid-template-columns: minmax(200px, 300px); }
 }
+
+/* —— Instagram links —— */
+.ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.ig-icon { width: 1.15em; height: 1.15em; flex-shrink: 0; }
+
+.nav-links a.ig-nav {
+  border: 1.5px solid var(--brown);
+  color: var(--brown-deep);
+  padding: 0.38rem 0.85rem;
+  white-space: nowrap;
+}
+.nav-links a.ig-nav:hover,
+.nav-links a.ig-nav:focus-visible {
+  background: var(--brown-deep);
+  border-color: var(--brown-deep);
+  color: var(--cream);
+}
+.nav-ig-item { margin-left: 0.35rem; }
+
+.footer-nav a.ig-footer {
+  display: inline-flex;
+  border: 1.5px solid rgba(212, 184, 90, 0.6);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
+.footer-nav a.ig-footer:hover { border-color: var(--cream); }
+.footer-nav { align-items: center; }
+
+.ig-cta {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+.ig-cta-text { color: var(--text-muted); margin-bottom: 0.9rem; }
+.ig-cta-btn { gap: 0.5rem; }
+
+@media (max-width: 860px) {
+  .nav-ig-item { margin-left: 0; width: 100%; }
+  .nav-links a.ig-nav { justify-content: center; }
+}
+.ig-inline { font-weight: 600; }
+.about-meta dd .ig-contact { color: var(--brown); text-decoration: none; }
+.about-meta dd .ig-contact:hover { text-decoration: underline; }
