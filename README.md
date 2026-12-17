@@ -46,7 +46,7 @@ npm run preview
 | Plant | `plant.html` | Taxonomy & anatomy, Arabica vs canephora, speciation, variety groups, geography; videos: plant growth stages, beans are seeds, Arabica vs Robusta |
 | Agriculture | `agriculture.html` | Accordion chapters: history, stats, soil, growth stages, yearly tasks, farming systems, climate/pests; videos: Kaldi and the Dancing Goats, The Coffee Ban, plant growth stages |
 | Process | `process.html` | Processing definitions, washed/honey/natural, fermentation, drying, milling; videos: washed, natural, honey, Monsooned Malabar, Kopi Luwak |
-| Videos | `videos.html` | All 13 Coffee Knowledge Talks videos |
+| Videos | `videos.html` | All 20 Coffee Knowledge Talks videos |
 | About | `about.html` | About the author |
 
 Shared assets: `css/styles.css`, `js/main.js`, `public/` (logo, favicons, `videos/`).
