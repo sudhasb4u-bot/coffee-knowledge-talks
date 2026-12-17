@@ -778,3 +778,91 @@ a:hover { color: var(--gold); }
 .ig-inline { font-weight: 600; }
 .about-meta dd .ig-contact { color: var(--brown); text-decoration: none; }
 .about-meta dd .ig-contact:hover { text-decoration: underline; }
+
+/* —— New topic pages —— */
+/* Wider header so the logo and all menu items fit on one line */
+@media (min-width: 861px) {
+  .nav-inner { max-width: 1320px; }
+  .logo { white-space: nowrap; }
+  .nav-links { flex-shrink: 0; }
+  .nav-links a { white-space: nowrap; }
+}
+@media (min-width: 861px) and (max-width: 1240px) {
+  .nav-links { gap: 0.1rem; }
+  .nav-links a { padding: 0.45rem 0.6rem; font-size: 0.92rem; }
+  .nav-links a.ig-nav { padding: 0.38rem 0.7rem; }
+}
+
+.roast-spectrum {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  margin: 1.25rem 0 0.4rem;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.roast-spectrum span {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1rem 0.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  min-height: 4.5rem;
+}
+.roast-spectrum span:nth-child(1) { background: #E3D3A3; color: #3C2415; }
+.roast-spectrum span:nth-child(2) { background: #D2AE72; color: #3C2415; }
+.roast-spectrum span:nth-child(3) { background: #B07E47; color: #FFF8EC; }
+.roast-spectrum span:nth-child(4) { background: #8A5A30; color: #FFF8EC; }
+.roast-spectrum span:nth-child(5) { background: #5E3A20; color: #FFF8EC; }
+.roast-spectrum span:nth-child(6) { background: #3C2415; color: #F5F0E8; }
+.spectrum-caption {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+@media (max-width: 600px) {
+  .roast-spectrum { grid-template-columns: repeat(3, 1fr); }
+}
+
+.factor-grid .stat-card .label strong { display: block; color: var(--brown-deep); font-size: 1rem; margin-bottom: 0.2rem; }
+.stat-card .label strong { color: var(--brown-deep); }
+
+.spider-figure {
+  margin: 1.25rem auto;
+  max-width: 520px;
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+.spider { width: 100%; height: auto; }
+.spider-label { font-family: var(--font-body); font-size: 15px; font-weight: 600; fill: #3C2415; }
+.spider-ring { font-family: var(--font-body); font-size: 11px; fill: #8A7566; }
+.spider-val { font-family: var(--font-body); font-size: 12px; font-weight: 700; fill: #3C2415; }
+.spider-figure figcaption { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; }
+
+/* Tablets: with the extra topic links the full menu no longer fits, so use the mobile menu there */
+@media (min-width: 861px) and (max-width: 1160px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-h);
+    left: 0; right: 0;
+    background: var(--cream);
+    flex-direction: column;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(111, 78, 55, 0.15);
+    box-shadow: var(--shadow);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { width: 100%; text-align: center; }
+  .nav-ig-item { margin-left: 0; width: 100%; }
+  .nav-links a.ig-nav { justify-content: center; }
+}
