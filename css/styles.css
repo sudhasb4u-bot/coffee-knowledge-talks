@@ -866,3 +866,66 @@ a:hover { color: var(--gold); }
   .nav-ig-item { margin-left: 0; width: 100%; }
   .nav-links a.ig-nav { justify-content: center; }
 }
+
+/* —— Topic images —— */
+.topic-figure { margin: 1.4rem 0 1.75rem; min-width: 0; }
+.topic-figure > img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  background: var(--cream-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.topic-figure-hero > img { max-height: 560px; }
+.topic-figure > img.topic-portrait { width: auto; max-width: 100%; margin-inline: auto; }
+.page-content > .topic-figure-hero { margin-top: 0; }
+.topic-figure figcaption {
+  margin-top: .55rem;
+  color: var(--text-muted);
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.topic-figure figcaption .topic-credit {
+  display: block;
+  margin-top: .15rem;
+  font-size: .75rem;
+  overflow-wrap: anywhere;
+}
+.pillar-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.1rem;
+}
+.brew-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.brew-grid .topic-figure { margin-bottom: 0; }
+.brew-grid .topic-figure > img { aspect-ratio: 4 / 3; object-fit: cover; }
+.topic-credits { margin-top: 1.5rem; color: var(--text-muted); font-size: .8rem; }
+.topic-credits summary { cursor: pointer; }
+.topic-credits ul { padding-left: 1.25rem; margin-top: .5rem; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .brew-grid { grid-template-columns: 1fr; gap: 0; }
+  .brew-grid .topic-figure { margin-bottom: 1.25rem; }
+  .topic-figure { margin: 1.1rem 0 1.4rem; }
+  .topic-figure > img, .topic-figure-hero > img { border-radius: var(--radius-sm); }
+}
+
+/* Keep each image's natural proportions without letterboxing. */
+.topic-figure { text-align: center; }
+.topic-figure > img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 620px;
+  margin-inline: auto;
+  background: transparent;
+}
+.brew-grid .topic-figure > img { width: 100%; }
